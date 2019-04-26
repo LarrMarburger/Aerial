@@ -2,17 +2,18 @@
 <channel>
 <title>Aerial</title>
 <item>
-<title>1.4.7 beta 3</title>
+<title>1.4.7 beta 10</title>
   <description>
           <![CDATA[
             <ul>
-              <li>Fix video check button not getting reenabled and message not being updated</li>
-              <li>Fix crashing startup bug with Sparkle never being initialized </li>
+              <li>You can now get beta updates optionnally through Sparkle!</li>
+              <li>Auto updates now work when the screensaver is playing, so you don't have to periodically launch control panel anymore!</li>
+              <li>Chinese simplified thanks to @LinkeyLeo!</li>
             </ul>
           ]]>
     </description>
-<pubDate>lun., 28 jan. 2019 16:45:29 +0100</pubDate>
+<pubDate>ven., 26 avr. 2019 12:12:29 +0100</pubDate>
 <sparkle:minimumSystemVersion>10.9</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/JohnCoates/Aerial/releases/download/v1.4.7beta3/Aerial.saver.zip" sparkle:version="1.4.7beta3" sparkle:shortVersionString="1.4.7beta3" sparkle:edSignature="95ggAm2ekU6hk1/Mf7VkenmerXsjxRLyCbLv6IVyx5SKc0r1vfeqhfDW0R3IijKb6u8oQc5CKPwVFXYQAMF/AA==" length="6057856" type="application/octet-stream"/>
+<enclosure url="https://github.com/JohnCoates/Aerial/releases/download/v1.4.7beta10/Aerial.saver.zip" sparkle:version="1.4.7beta10" sparkle:shortVersionString="1.4.7beta10"  sparkle:edSignature="t5HCJROJvbQ0M3JDAXpA/CM+sDjyqlTnG45KYxlEstPDwaDaXne0hCw0dQS2AkO4k8qnGz07oTC2gYMdzaipBw==" length="5672972" type="application/octet-stream"/>
 </item>
 </channel></rss>
