@@ -59,10 +59,29 @@ class ClockLayer: AnimationLayer {
     }
 
     func getTimeString() -> String {
+        var locale = Locale.current
+
+        let preferences = Preferences.sharedInstance
+        if preferences.ciOverrideLanguage != "" {
+            locale = Locale(identifier: preferences.ciOverrideLanguage!)
+        }
+
+        // Handle the manual override
+        if PrefsInfo.clock.clockFormat == .t12hours {
+            locale = Locale(identifier: "en_US")
+        } else {
+            locale = Locale(identifier: "fr_FR")
+        }
+
         let dateFormatter = DateFormatter()
         dateFormatter.dateFormat = DateFormatter.dateFormat(fromTemplate: config!.showSeconds
             ? "j:mm:ss"
-            : "j:mm", options: 0, locale: Locale.current)
+            : "j:mm", options: 0, locale: locale)
+
+        if config!.hideAmPm {
+            dateFormatter.amSymbol = ""
+            dateFormatter.pmSymbol = ""
+        }
 
         return dateFormatter.string(from: Date())
     }
