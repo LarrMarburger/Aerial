@@ -9,7 +9,7 @@
 import Foundation
 import AVKit
 
-class MessageLayer: AnimationLayer {
+class MessageLayer: AnimationTextLayer {
     var config: PrefsInfo.Message?
     var wasSetup = false
 
@@ -39,7 +39,7 @@ class MessageLayer: AnimationLayer {
         self.corner = config.corner
     }
 
-    override func setupForVideo(video: AerialVideo, player: AVPlayer) {
+    func setupForVideo(video: AerialVideo, player: AVPlayer) {
         // Only run this once, if enabled
         if !wasSetup && config!.message != "" {
             wasSetup = true
