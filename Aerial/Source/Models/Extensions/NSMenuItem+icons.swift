@@ -1,5 +1,5 @@
 //
-//  NSPopUpButton+icons.swift
+//  NSMenuItem+icons.swift
 //  Aerial
 //
 //  Created by Guillaume Louel on 30/07/2020.
